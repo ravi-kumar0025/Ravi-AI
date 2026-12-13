@@ -1,4 +1,4 @@
-# Ravi AI — Personal Portfolio Assistant
+# Ravi AI - Personal Portfolio Assistant (work ongoing)
 
 A locally powered AI chatbot that makes exploring my portfolio interactive. Built with **FastAPI, React, Ollama, Mem0, and Qdrant**, Ravi AI answers questions about my background, technical skills, projects, and experience through a conversational interface.
 
@@ -327,28 +327,6 @@ The following files and directories are excluded from version control:
 - Python environments and Node.js dependencies.
 
 **Note:** Local deployment does not automatically guarantee complete privacy. Review the configuration and any external integrations before deploying or sharing an instance.
-
-## Current Scope
-
-Ravi AI currently focuses on providing a lightweight conversational interface for portfolio exploration.
-
-The implementation prioritizes:
-
-- Accurate portfolio-grounded responses.
-- Local language model inference.
-- Context-aware memory retrieval.
-- Persistent conversation history.
-- A simple and maintainable application architecture.
-
-## Future Improvements
-
-Potential areas for further development include:
-
-- Improved conversation context handling.
-- More efficient knowledge retrieval.
-- Streaming responses.
-- Production deployment and security hardening.
-- Improved memory management.
 
 ## Author
 
