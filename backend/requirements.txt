@@ -1,0 +1,6 @@
+
+fastapi
+uvicorn[standard]
+ollama
+mem0ai
+python-dotenv
